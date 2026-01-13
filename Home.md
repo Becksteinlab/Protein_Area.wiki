@@ -1,4 +1,12 @@
 # How to use Protein_Area
+## Installation
+
+Follow README.
+
+Use as
+```bash
+python -m Protein_Area.ProteinArea [ARGS]
+```
 
 ## Pre-processing
 
@@ -52,7 +60,7 @@ mamba activate proteinarea
 
 output="Chol1_V1.npy"
 
-python ProteinArea.py \
+python -m Protein_Area.ProteinArea.py \
     step7_production.tpr step7_center_on_sys.xtc \
     --output ${output} \
     --zmin 27 \
