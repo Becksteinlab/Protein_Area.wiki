@@ -28,10 +28,12 @@ gmx trjconv -s step7_production.tpr \
 Protein
 System
 EOF
+```
 
+
+## Running the analysis
 
 ```bash 
-
 #!/usr/bin/env bash
 #SBATCH --job-name=area_V1
 #SBATCH --output=slurm.%j.out
@@ -61,8 +63,4 @@ python ProteinArea.py \
 
 echo "Saved area to $output"
 echo "Analysis complete!"
-
-
-
-
-## Running the analysis
+```
