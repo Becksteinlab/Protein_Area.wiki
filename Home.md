@@ -6,7 +6,6 @@ We need a trajectory with the system centered on the membrane with the protein w
 
 Example with GROMACS (actually centers on the protein, which _should_ be sufficient)
 ```bash
-# add code here
 #!/usr/bin/env bash
 #SBATCH --job-name=center_on_sys
 #SBATCH --output=center_on_sys.%j.out
