@@ -29,7 +29,7 @@ gmx trjconv -s step7_production.tpr \
 Protein
 System
 EOF
-
+```
 
 
 ## Running the analysis
