@@ -28,7 +28,41 @@ gmx trjconv -s step7_production.tpr \
 Protein
 System
 EOF
-```
+
+
+```bash 
+
+#!/usr/bin/env bash
+#SBATCH --job-name=area_V1
+#SBATCH --output=slurm.%j.out
+#SBATCH --partition=compute
+#SBATCH --nodes=1
+#SBATCH --ntasks=8
+#SBATCH --mem=12G
+
+set -euo pipefail
+
+echo "Starting ProteinArea on step7_center_on_sys.xtc "
+module purge
+
+eval "$(mamba shell hook --shell bash)"
+mamba activate proteinarea
+
+output="Chol1_V1.npy"
+
+python ProteinArea.py \
+    step7_production.tpr step7_center_on_sys.xtc \
+    --output ${output} \
+    --zmin 27 \
+    --zmax 137 \
+    --layer 0.5 \
+    --backend multiprocessing \
+    --workers ${SLURM_NTASKS} 
+
+echo "Saved area to $output"
+echo "Analysis complete!"
+
+
 
 
 ## Running the analysis
