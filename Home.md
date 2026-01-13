@@ -5,7 +5,7 @@ Follow README.
 
 Use as
 ```bash
-python -m Protein_Area.ProteinArea [ARGS]
+python -m Protein_Area.ProteinArea -s TOPOLOGY -f TRAJECTORY -d SLICETHICKNESS
 ```
 
 ## Pre-processing
