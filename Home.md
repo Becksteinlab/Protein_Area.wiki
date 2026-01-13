@@ -2,7 +2,7 @@
 
 ## Pre-processing
 
-We need a trajectory with the system centered on the membrane with the protein whole (and near the center). Do not remove rotation (i.e., do not superimpose).
+We need a trajectory with the system centered on the membrane with the protein whole (and near the center). Do not remove rotation (i.e., do not superimpose). If you analyze multiple systems, ensure that they are all oriented in the same way in the membrane.
 
 Example with GROMACS (actually centers on the protein, which _should_ be sufficient)
 ```bash
